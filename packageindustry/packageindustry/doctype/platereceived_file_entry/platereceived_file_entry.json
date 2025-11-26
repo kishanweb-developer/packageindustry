@@ -1,0 +1,49 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-10-09 17:40:21.009090",
+ "custom": 1,
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "plate_file",
+  "file_description",
+  "send_file"
+ ],
+ "fields": [
+  {
+   "fieldname": "plate_file",
+   "fieldtype": "Attach",
+   "in_list_view": 1,
+   "label": "Plate File"
+  },
+  {
+   "fieldname": "file_description",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "File Description",
+   "reqd": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "send_file",
+   "fieldtype": "Check",
+   "label": "Send File"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2025-10-09 17:41:48.533954",
+ "modified_by": "Administrator",
+ "module": "PackageIndustry",
+ "name": "PlateReceived File Entry",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

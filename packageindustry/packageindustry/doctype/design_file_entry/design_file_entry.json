@@ -1,0 +1,53 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-09-29 12:53:33.913568",
+ "custom": 1,
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "send_file",
+  "design_file",
+  "file_description"
+ ],
+ "fields": [
+  {
+   "default": "1",
+   "fieldname": "send_file",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "Send This File",
+   "width": "100"
+  },
+  {
+   "fieldname": "design_file",
+   "fieldtype": "Attach",
+   "in_list_view": 1,
+   "label": "Design File",
+   "reqd": 1,
+   "width": "300"
+  },
+  {
+   "fieldname": "file_description",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "File Description",
+   "width": "200"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2025-10-10 11:48:12.436716",
+ "modified_by": "Administrator",
+ "module": "PackageIndustry",
+ "name": "Design File Entry",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
